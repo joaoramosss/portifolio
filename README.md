@@ -2,7 +2,7 @@
 
 Personal portfolio of João Ramos: AI developer working with LLMs, agents and computer vision.
 
-**Live: [joaoramos.vercel.app](https://joaoramos.vercel.app)**
+**Live: [joaoramoss.vercel.app](https://joaoramoss.vercel.app)**
 
 The page is built from scratch, in front of the visitor, by a team of simulated agents. Five
 named cursors (planner, writer, designer, coder, reviewer) work in parallel: each one picks the
