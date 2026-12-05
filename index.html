@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>João Ramos · Desenvolvedor de IA</title>
+  <meta name="description" content="Portfólio de João Ramos, desenvolvedor de IA: LLMs, agentes e visão computacional. Projeto em destaque: agente text-to-SQL em Python puro.">
+  <meta name="theme-color" content="#0c0d0f">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="João Ramos · Desenvolvedor de IA">
+  <meta property="og:description" content="LLMs, agentes e visão computacional. Projeto em destaque: agente text-to-SQL em Python puro, com avaliação reproduzível (29/30).">
+  <meta property="og:url" content="https://joaoramos.vercel.app/">
+  <meta property="og:image" content="https://joaoramos.vercel.app/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    // Before first paint: turns on the build effect. Without JS everything is simply visible.
+    document.documentElement.classList.add("js");
+  </script>
+  <script src="/js/i18n.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Ir para o conteúdo</a>
+
+  <header class="topbar">
+    <a class="brand" href="#topo" aria-label="João Ramos, início"><span class="prompt">▸</span>joão.ramos</a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#projetos" data-i18n="nav.projects">projetos</a>
+      <a href="#sobre" data-i18n="nav.about">sobre</a>
+      <a href="#contato" data-i18n="nav.contact">contato</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="topo" data-step="hero">
+      <canvas class="field" aria-hidden="true"></canvas>
+      <div class="wrap hero-inner">
+        <p class="eyebrow mono" data-b data-i18n="hero.eyebrow">// portfolio.build() · Joinville, SC</p>
+        <h1 class="name" data-b>João Ramos</h1>
+        <p class="role" data-b data-i18n="hero.role">Desenvolvedor de IA · LLMs, Agentes &amp; Visão Computacional</p>
+        <p class="bio" data-b data-i18n="hero.bio">Analista de IA Trainee na Tupy S/A, em Joinville. Desenvolvo soluções de IA para a indústria, com visão computacional e integrações de dados em Python, e hoje meu foco está em LLMs e agentes de IA. Estudo Engenharia de Software na Católica SC (formatura em 12/2028).</p>
+        <div class="cta" data-b>
+          <a class="btn btn-primary" href="#projetos" data-i18n="hero.cta">ver projetos</a>
+          <a class="btn" href="https://github.com/joaoramosss" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/joao-h-ramos/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="/assets/Curriculo_Joao_Ramos.pdf" target="_blank" rel="noopener" data-i18n="hero.cv">currículo (PDF) ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="section" id="projetos" data-step="projetos">
+      <div class="wrap">
+        <h2 class="section-title" data-b><span class="mono num">01</span> <span data-i18n="projects.title">projetos</span></h2>
+
+        <article class="feature" data-b>
+          <div class="feature-media">
+            <video class="demo" muted loop playsinline preload="none" poster="/assets/img/text-to-sql-poster.jpg"
+                   aria-label="Demonstração: pergunta em português, gráfico de barras com a resposta e painel com o SQL gerado"
+                   data-i18n-aria="projects.tts.video">
+              <source src="/assets/img/text-to-sql-demo.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="feature-body">
+           <div class="feature-text">
+            <p class="tag mono" data-i18n="projects.tts.tag">em destaque · 2026</p>
+            <h3 data-i18n="projects.tts.title">Agente text-to-SQL</h3>
+            <p data-i18n="projects.tts.desc">Responde perguntas em português sobre ~100 mil pedidos de e-commerce (dataset Olist). O LLM lê o esquema, escreve o SQL, roda no DuckDB, corrige a consulta sozinho quando falha e responde com tabela, gráfico e uma explicação curta. Python puro, sem framework de agentes.</p>
+            <ol class="pipeline mono" aria-label="Pipeline do agente" data-i18n-aria="projects.tts.pipeline">
+              <li data-i18n="projects.tts.p1">pergunta</li>
+              <li data-i18n="projects.tts.p2">esquema</li>
+              <li>SQL</li>
+              <li data-i18n="projects.tts.p3">guardrails</li>
+              <li>DuckDB</li>
+              <li data-i18n="projects.tts.p4">autocorreção</li>
+              <li data-i18n="projects.tts.p5">resposta</li>
+            </ol>
+           </div>
+           <div class="feature-meta">
+            <dl class="metrics mono">
+              <div><dt data-i18n="projects.tts.m1">avaliação</dt><dd>29/30</dd></div>
+              <div><dt data-i18n="projects.tts.m2">chamadas LLM / pergunta</dt><dd>2</dd></div>
+              <div><dt data-i18n="projects.tts.m3">frameworks de agente</dt><dd>0</dd></div>
+            </dl>
+            <ul class="chips mono">
+              <li>Python 3.12</li><li>DuckDB</li><li>Groq · gpt-oss-120b</li><li>Streamlit</li><li>uv</li><li data-i18n="projects.tts.chip">traces por pergunta</li>
+            </ul>
+            <div class="links">
+              <a class="btn btn-primary" href="https://olist-text-to-sql.streamlit.app/" target="_blank" rel="noopener" data-i18n="projects.demo">demo ao vivo ↗</a>
+              <a class="btn" href="https://github.com/joaoramosss/agent-text-to-sql" target="_blank" rel="noopener" data-i18n="projects.code">código ↗</a>
+            </div>
+           </div>
+          </div>
+        </article>
+
+        <div class="grid">
+          <article class="card" data-b>
+            <p class="tag mono" data-i18n="projects.nw.tag">tech lead · equipe de 4</p>
+            <h3>Numbers World 2</h3>
+            <p data-i18n="projects.nw.desc">Serious game de matemática feito em Godot 4: o jogador soma frações para reconstruir uma ponte e chegar à próxima fase. Projeto extensionista de Engenharia de Software na Católica SC, com versão web e executável para Windows.</p>
+            <ul class="chips mono"><li>Godot 4</li><li>GDScript</li><li>game design</li></ul>
+            <div class="links">
+              <a href="https://github.com/DevVHW/Number-Word-2/releases" target="_blank" rel="noopener" data-i18n="projects.play">jogar ↗</a>
+              <a href="https://github.com/DevVHW/Number-Word-2" target="_blank" rel="noopener" data-i18n="projects.code">código ↗</a>
+            </div>
+          </article>
+
+          <article class="card" data-b>
+            <p class="tag mono" data-i18n="projects.qrvoo.tag">CLI · web · CI/CD</p>
+            <h3>QRVoo</h3>
+            <p data-i18n="projects.qrvoo.desc">Gera um QR Code que abre direto a busca de passagens no Skyscanner, Kayak, Momondo ou Google Flights. Tem CLI, interface web em Flask e imagem Docker; o CI roda ruff, pytest (cobertura mínima de 80%), bandit e pip-audit, com pipelines de release e rollback.</p>
+            <ul class="chips mono"><li>Python</li><li>Flask</li><li>Docker</li><li>GitHub Actions</li></ul>
+            <div class="links">
+              <a href="https://github.com/joaoramosss/qrvoo" target="_blank" rel="noopener" data-i18n="projects.code">código ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section" id="sobre" data-step="sobre">
+      <div class="wrap">
+        <h2 class="section-title" data-b><span class="mono num">02</span> <span data-i18n="about.title">sobre</span></h2>
+        <div class="about">
+          <div class="about-col" data-b>
+            <h3 class="mono small" data-i18n="about.stack">stack</h3>
+            <dl class="stack">
+              <dt data-i18n="about.ai">IA e dados</dt>
+              <dd>Python · LLMs · <span data-i18n="about.agents">agentes</span> · text-to-SQL · <span data-i18n="about.evals">avaliação e tracing de LLMs</span> · OpenCV · <span data-i18n="about.cv">visão computacional</span> · SQL · DuckDB · Oracle · Azure · Qlik Sense</dd>
+              <dt data-i18n="about.dev">Desenvolvimento</dt>
+              <dd>Docker · Linux · Git/GitHub · Streamlit · Node.js/Express · Java · pytest/Vitest</dd>
+              <dt data-i18n="about.langs">Idiomas</dt>
+              <dd data-i18n="about.langs.v">português (nativo) · inglês (intermediário/avançado) · espanhol (básico)</dd>
+            </dl>
+          </div>
+          <div class="about-col" data-b>
+            <h3 class="mono small" data-i18n="about.path">trajetória</h3>
+            <ol class="timeline">
+              <li><span class="mono when" data-i18n="about.t1.when">05/2026 – atual</span><strong data-i18n="about.t1.role">Analista de IA Trainee</strong><span>Tupy S/A</span></li>
+              <li><span class="mono when">08/2025 – 05/2026</span><strong data-i18n="about.t2.role">Treinamento e Desenvolvimento</strong><span>Tupy S/A</span></li>
+              <li><span class="mono when">12/2024 – 08/2025</span><strong data-i18n="about.t3.role">Engenharia Logística</strong><span>Whirlpool Corporation</span></li>
+              <li><span class="mono when" data-i18n="about.t4.when">até 12/2028</span><strong data-i18n="about.t4.role">Engenharia de Software</strong><span data-i18n="about.t4.org">Universidade Católica de Santa Catarina</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section contact" id="contato" data-step="contato">
+      <div class="wrap">
+        <h2 class="section-title" data-b><span class="mono num">03</span> <span data-i18n="contact.title">contato</span></h2>
+        <p class="contact-lead" data-b data-i18n="contact.lead">Aberto a conversas sobre vagas, estágios e projetos com LLMs e agentes.</p>
+        <div class="contact-mail" data-b>
+          <a class="mail" href="mailto:joao.henriqueramos99@gmail.com">joao.henriqueramos99@gmail.com</a>
+          <button type="button" class="btn copy" data-copy="joao.henriqueramos99@gmail.com" data-i18n="contact.copy">copiar</button>
+        </div>
+        <ul class="contact-links mono" data-b>
+          <li><a href="https://www.linkedin.com/in/joao-h-ramos/" target="_blank" rel="noopener">linkedin.com/in/joao-h-ramos ↗</a></li>
+          <li><a href="https://github.com/joaoramosss" target="_blank" rel="noopener">github.com/joaoramosss ↗</a></li>
+          <li><a href="/assets/Curriculo_Joao_Ramos.pdf" target="_blank" rel="noopener" data-i18n="contact.cv">currículo (PDF) ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap mono">
+      <p data-i18n="footer.made">Feito à mão em HTML, CSS e JavaScript, sem framework. O painel de trace no canto mede a montagem desta página.</p>
+      <p>© 2026 João Ramos</p>
+    </div>
+  </footer>
+
+  <!-- Trace panel: the "agent" that builds the page logs its spans here -->
+  <aside class="trace" aria-label="Trace da montagem da página" data-i18n-aria="trace.label">
+    <div class="trace-head">
+      <button type="button" class="trace-toggle" aria-expanded="true">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="mono">trace</span>
+        <span class="mono trace-status"></span>
+      </button>
+      <div class="trace-actions">
+        <button type="button" class="mono t-skip" data-i18n="trace.skip">pular</button>
+        <button type="button" class="mono t-replay" data-i18n="trace.replay">refazer</button>
+      </div>
+    </div>
+    <ol class="trace-log mono" aria-live="polite"></ol>
+  </aside>
+</body>
+</html>
